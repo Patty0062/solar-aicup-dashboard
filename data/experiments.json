@@ -102,5 +102,25 @@
     "tiou_hotspot": 0.19817,
     "tiou_solar_panel": 0.88888,
     "status": "evaluated"
+  },
+  {
+    "name": "llama3_hotspot_010",
+    "score": 0.6620183,
+    "f1_text": 0.92881,
+    "f1_tiou": 0.54767,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.21439,
+    "tiou_solar_panel": 0.88742,
+    "status": "evaluated"
+  },
+  {
+    "name": "llama3_cnn_dino_s3",
+    "score": 0.6730917,
+    "f1_text": 0.96393,
+    "f1_tiou": 0.54844,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.21526,
+    "tiou_solar_panel": 0.88885,
+    "status": "evaluated"
   }
 ]
