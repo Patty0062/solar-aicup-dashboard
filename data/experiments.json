@@ -122,5 +122,85 @@
     "tiou_hotspot": 0.21526,
     "tiou_solar_panel": 0.88885,
     "status": "evaluated"
+  },
+  {
+    "name": "EXP-045",
+    "score": 0.672041,
+    "f1_text": 0.9391,
+    "f1_tiou": 0.55758,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.24308,
+    "tiou_solar_panel": 0.88845,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-046",
+    "score": 0.6725264,
+    "f1_text": 0.94398,
+    "f1_tiou": 0.55618,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.23882,
+    "tiou_solar_panel": 0.88852,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-051K",
+    "score": 0.6644969,
+    "f1_text": 0.91912,
+    "f1_tiou": 0.55536,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.23312,
+    "tiou_solar_panel": 0.89177,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-052G",
+    "score": 0.6643926,
+    "f1_text": 0.9144,
+    "f1_tiou": 0.55724,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.23873,
+    "tiou_solar_panel": 0.89179,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-054B",
+    "score": 0.6637729,
+    "f1_text": 0.91233,
+    "f1_tiou": 0.55724,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.23873,
+    "tiou_solar_panel": 0.89179,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-055C",
+    "score": 0.6874407,
+    "f1_text": 1.0,
+    "f1_tiou": 0.55348,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.22661,
+    "tiou_solar_panel": 0.89263,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-061G",
+    "score": 0.6877308,
+    "f1_text": 1.0,
+    "f1_tiou": 0.5539,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.22785,
+    "tiou_solar_panel": 0.89263,
+    "status": "evaluated"
+  },
+  {
+    "name": "EXP-063",
+    "score": 0.688458,
+    "f1_text": 1.0,
+    "f1_tiou": 0.55494,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.22785,
+    "tiou_solar_panel": 0.89575,
+    "status": "evaluated"
   }
 ]
