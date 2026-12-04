@@ -202,5 +202,53 @@
     "tiou_hotspot": 0.22785,
     "tiou_solar_panel": 0.89575,
     "status": "evaluated"
+  },
+  {
+    "name": "EXP-067B",
+    "score": 0.6898404,
+    "f1_text": 1.0,
+    "f1_tiou": 0.55691,
+    "tiou_crack": 0.54121,
+    "tiou_hotspot": 0.23351,
+    "tiou_solar_panel": 0.89601,
+    "rank": "360/362",
+    "status": "evaluated",
+    "notes": "歷史正式評測紀錄。"
+  },
+  {
+    "name": "EXP-069H",
+    "score": 0.7019583,
+    "f1_text": 1.0,
+    "f1_tiou": 0.57422,
+    "tiou_crack": 0.59902,
+    "tiou_hotspot": 0.22785,
+    "tiou_solar_panel": 0.89579,
+    "rank": "360/362",
+    "status": "evaluated",
+    "notes": "保守融合版本正式評測。"
+  },
+  {
+    "name": "EXP-070",
+    "score": 0.7349146,
+    "f1_text": 0.99137,
+    "f1_tiou": 0.625,
+    "tiou_crack": 0.74528,
+    "tiou_hotspot": 0.23351,
+    "tiou_solar_panel": 0.8962,
+    "rank": "355/362",
+    "status": "evaluated",
+    "notes": "最終提交前最佳正式成績。"
+  },
+  {
+    "name": "final_relative_filter_010",
+    "score": 0.7370591,
+    "f1_text": 1.0,
+    "f1_tiou": 0.62437,
+    "tiou_crack": 0.74528,
+    "tiou_hotspot": 0.23141,
+    "tiou_solar_panel": 0.8964,
+    "rank": "203/365",
+    "status": "evaluated",
+    "notes": "EXP-083 最終提交；25個hotspot重新分類，F1_TEXT恢復滿分，總分提升0.0021445。"
   }
 ]
